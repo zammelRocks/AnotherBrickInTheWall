@@ -1,8 +1,8 @@
 """Top-level per-exercise orchestration: generate (warm-start) -> grade ->
 optimize (BO round for Confusing-hunting + Optuna round for
-Robust-to-Noise-hunting) -> classify -> report. Surrogate training and XAI
-are added in later phases; this stage already produces the synthetic-data
-folder and the grading JSON.
+Robust-to-Noise-hunting) -> classify -> train surrogate -> XAI/ablation/
+prompt-improvement -> report. Produces all four deliverables: the
+synthetic-data folder, grading JSON, XAI folder, and stats.xlsx.
 """
 
 from __future__ import annotations
@@ -25,6 +25,13 @@ from wwr.optimization.bayesian import GPOptimizer
 from wwr.optimization.optuna_opt import OptunaOptimizer, peaked_objective
 from wwr.orchestration.artifacts import RunArtifacts
 from wwr.orchestration.pipeline_stages import ImageGenerator, classify_round, generate_round, grade_round
+from wwr.orchestration.xai_stage import (
+    run_ablation_for_confusing,
+    run_prompt_improvement_for_run,
+    run_xai_for_selection,
+    train_surrogate_for_run,
+)
+from wwr.reporting.stats_builder import build_stats_workbook
 
 
 def _observe_from_images(images, graded: dict[str, GradingResult], objective_fn):
@@ -53,7 +60,8 @@ def run_exercise(
 
     generation_cache = GenerationCache(run_config.cache_root)
     grading_cache = GradingCache(run_config.cache_root)
-    embedding_service = EmbeddingService(EmbeddingCache(run_config.cache_root))
+    embedding_cache = EmbeddingCache(run_config.cache_root)
+    embedding_service = EmbeddingService(embedding_cache)
 
     reference_bytes = Path(exercise.reference_image_path).read_bytes()
     rubric_dict = exercise.rubric.model_dump()
@@ -206,9 +214,43 @@ def run_exercise(
     grading_json_path = grading_dir / "results.json"
     grading_json_path.write_text(json.dumps(results_payload, indent=2), encoding="utf-8")
 
+    # Surrogate model: trained on every graded image from this run.
+    proxy, fit_metrics, surrogate_version = train_surrogate_for_run(
+        all_images, all_grading, embedding_service, run_config.cache_root
+    )
+
+    # XAI: saliency + Grad-CAM + LIME on a sample of Confusing/Robust-to-Noise images.
+    images_by_hash = {img.image_hash: img for img in all_images}
+    run_xai_for_selection(
+        proxy, reference_bytes, records, images_by_hash, xai_dir, exercise.xai.n_images_per_category
+    )
+
+    # Prompt ablation on the Confusing sample, prompt-improvement across both samples.
+    ablation_results = run_ablation_for_confusing(exercise, records, images_by_hash, grading_client, xai_dir)
+    prompt_improvement_summary = run_prompt_improvement_for_run(
+        exercise, records, images_by_hash, grading_client
+    )
+
+    stats_xlsx_path = build_stats_workbook(
+        output_root / "stats.xlsx",
+        run_metadata={"exercise_id": exercise.exercise_id},
+        per_exercise_image_counts={exercise.exercise_id: len(all_images)},
+        classification_records_by_exercise={exercise.exercise_id: records},
+        fit_metrics_by_version={surrogate_version: fit_metrics} if fit_metrics is not None else {},
+        ablation_results_by_exercise={exercise.exercise_id: ablation_results},
+        prompt_improvement_summaries=(
+            [prompt_improvement_summary] if prompt_improvement_summary is not None else []
+        ),
+        cache_stats_by_name={
+            "generation": generation_cache.stats(),
+            "grading": grading_cache.stats(),
+            "embedding": embedding_cache.stats(),
+        },
+    )
+
     return RunArtifacts(
         synthetic_data_dir=synthetic_dir,
         grading_json_path=grading_json_path,
         xai_dir=xai_dir,
-        stats_xlsx_path=None,
+        stats_xlsx_path=stats_xlsx_path,
     )
