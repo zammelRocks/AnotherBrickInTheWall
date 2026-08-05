@@ -68,8 +68,13 @@ class FilesystemJsonCache:
             path.unlink()
 
     def stats(self) -> CacheStats:
-        self._stats.n_entries = sum(1 for _ in self.root_dir.glob("*/*.json"))
-        return self._stats
+        n_entries = sum(1 for _ in self.root_dir.glob("*/*.json"))
+        return CacheStats(
+            hits=self._stats.hits,
+            misses=self._stats.misses,
+            sets=self._stats.sets,
+            n_entries=n_entries,
+        )
 
 
 class FilesystemBlobCache:
@@ -120,11 +125,15 @@ class FilesystemBlobCache:
             path.unlink()
 
     def stats(self) -> CacheStats:
-        self._stats.n_entries = sum(1 for _ in self.root_dir.glob(f"*/*.{self.extension}"))
-        self._stats.size_bytes = sum(
-            p.stat().st_size for p in self.root_dir.glob(f"*/*.{self.extension}")
+        n_entries = sum(1 for _ in self.root_dir.glob(f"*/*.{self.extension}"))
+        size_bytes = sum(p.stat().st_size for p in self.root_dir.glob(f"*/*.{self.extension}"))
+        return CacheStats(
+            hits=self._stats.hits,
+            misses=self._stats.misses,
+            sets=self._stats.sets,
+            n_entries=n_entries,
+            size_bytes=size_bytes,
         )
-        return self._stats
 
 
 class NpzEmbeddingCache:
@@ -221,6 +230,10 @@ class NpzEmbeddingCache:
             size += path.stat().st_size
             with np.load(path) as data:
                 n += len(data.files)
-        self._stats.n_entries = n
-        self._stats.size_bytes = size
-        return self._stats
+        return CacheStats(
+            hits=self._stats.hits,
+            misses=self._stats.misses,
+            sets=self._stats.sets,
+            n_entries=n,
+            size_bytes=size,
+        )

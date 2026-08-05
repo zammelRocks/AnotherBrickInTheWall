@@ -38,6 +38,23 @@ def test_json_cache_stats_hits_and_misses(tmp_path):
     assert stats.n_entries == 1
 
 
+def test_json_cache_stats_snapshots_dont_alias(tmp_path):
+    """stats() must return an independent snapshot -- a caller comparing
+    stats_before vs stats_after should see the counts at the time of each
+    call, not the same mutable object reflecting only the latest state.
+    """
+    cache = FilesystemJsonCache(tmp_path)
+    cache.set("k1", {"a": 1})
+    cache.get("k1")
+
+    stats_before = cache.stats()
+    cache.get("k1")
+    stats_after = cache.stats()
+
+    assert stats_before.hits == 1
+    assert stats_after.hits == 2
+
+
 def test_blob_cache_roundtrip(tmp_path):
     cache = FilesystemBlobCache(tmp_path, extension="png")
     cache.set("imgkey", b"fake png bytes")

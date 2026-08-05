@@ -154,7 +154,7 @@ class RunConfig(BaseSettings):
     (.env), never from a committed exercise manifest.
     """
 
-    model_config = SettingsConfigDict(env_prefix="", extra="ignore")
+    model_config = SettingsConfigDict(env_prefix="", extra="ignore", populate_by_name=True)
 
     output_root: Path
     cache_root: Path
