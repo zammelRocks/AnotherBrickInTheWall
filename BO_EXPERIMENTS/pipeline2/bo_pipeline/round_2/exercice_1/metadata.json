@@ -1,0 +1,2102 @@
+[
+    {
+        "image": "img_0.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2634,
+            "noise_level": 2.634,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_1.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3136,
+            "noise_level": 3.136,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_2.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2837,
+            "noise_level": 2.837,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_3.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2693,
+            "noise_level": 2.693,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_4.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3517,
+            "noise_level": 3.517,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_5.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2642,
+            "noise_level": 2.642,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_6.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2641,
+            "noise_level": 2.641,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_7.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2634,
+            "noise_level": 2.634,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_8.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2797,
+            "noise_level": 2.797,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_9.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.247,
+            "noise_level": 2.47,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_10.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2483,
+            "noise_level": 2.483,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_11.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2635,
+            "noise_level": 2.635,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_12.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2734,
+            "noise_level": 2.734,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_13.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2685,
+            "noise_level": 2.685,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_14.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2622,
+            "noise_level": 2.622,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_15.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2718,
+            "noise_level": 2.718,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_16.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2713,
+            "noise_level": 2.713,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_17.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2539,
+            "noise_level": 2.539,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_18.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.256,
+            "noise_level": 2.56,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_19.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2435,
+            "noise_level": 2.435,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_20.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.268,
+            "noise_level": 2.68,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_21.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2652,
+            "noise_level": 2.652,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_22.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2762,
+            "noise_level": 2.762,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_23.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2777,
+            "noise_level": 2.777,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_24.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2511,
+            "noise_level": 2.511,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_25.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2487,
+            "noise_level": 2.487,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_26.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2763,
+            "noise_level": 2.763,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_27.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2592,
+            "noise_level": 2.592,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_28.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2672,
+            "noise_level": 2.672,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_29.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2797,
+            "noise_level": 2.797,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_30.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2554,
+            "noise_level": 2.554,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_31.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2567,
+            "noise_level": 2.567,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_32.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2664,
+            "noise_level": 2.664,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_33.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2605,
+            "noise_level": 2.605,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_34.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.258,
+            "noise_level": 2.58,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_35.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2697,
+            "noise_level": 2.697,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_36.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2742,
+            "noise_level": 2.742,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_37.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2513,
+            "noise_level": 2.513,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_38.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2491,
+            "noise_level": 2.491,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_39.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2607,
+            "noise_level": 2.607,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_40.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2829,
+            "noise_level": 2.829,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_41.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2535,
+            "noise_level": 2.535,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_42.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2705,
+            "noise_level": 2.705,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_43.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2565,
+            "noise_level": 2.565,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_44.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2515,
+            "noise_level": 2.515,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_45.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2667,
+            "noise_level": 2.667,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_46.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2763,
+            "noise_level": 2.763,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_47.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2728,
+            "noise_level": 2.728,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_48.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2649,
+            "noise_level": 2.649,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_49.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2539,
+            "noise_level": 2.539,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_50.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2436,
+            "noise_level": 2.436,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_51.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2758,
+            "noise_level": 2.758,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_52.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2789,
+            "noise_level": 2.789,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_53.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2805,
+            "noise_level": 2.805,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_54.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2443,
+            "noise_level": 2.443,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_55.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2627,
+            "noise_level": 2.627,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_56.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.265,
+            "noise_level": 2.65,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_57.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2641,
+            "noise_level": 2.641,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_58.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2826,
+            "noise_level": 2.826,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_59.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2812,
+            "noise_level": 2.812,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_60.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2718,
+            "noise_level": 2.718,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_61.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2548,
+            "noise_level": 2.548,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_62.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2659,
+            "noise_level": 2.659,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_63.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2438,
+            "noise_level": 2.438,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_64.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2628,
+            "noise_level": 2.628,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_65.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2594,
+            "noise_level": 2.594,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_66.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2684,
+            "noise_level": 2.684,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_67.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2442,
+            "noise_level": 2.442,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_68.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2475,
+            "noise_level": 2.475,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_69.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2449,
+            "noise_level": 2.449,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_70.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2821,
+            "noise_level": 2.821,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_71.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2551,
+            "noise_level": 2.551,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_72.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2495,
+            "noise_level": 2.495,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_73.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2439,
+            "noise_level": 2.439,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_74.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2521,
+            "noise_level": 2.521,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_75.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2526,
+            "noise_level": 2.526,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_76.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2519,
+            "noise_level": 2.519,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_77.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.256,
+            "noise_level": 2.56,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_78.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2694,
+            "noise_level": 2.694,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_79.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2728,
+            "noise_level": 2.728,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_80.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2671,
+            "noise_level": 2.671,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_81.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2802,
+            "noise_level": 2.802,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_82.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2786,
+            "noise_level": 2.786,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_83.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2605,
+            "noise_level": 2.605,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_84.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2543,
+            "noise_level": 2.543,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_85.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2524,
+            "noise_level": 2.524,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_86.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2642,
+            "noise_level": 2.642,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_87.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2523,
+            "noise_level": 2.523,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_88.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2742,
+            "noise_level": 2.742,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_89.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2523,
+            "noise_level": 2.523,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_90.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2749,
+            "noise_level": 2.749,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_91.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2834,
+            "noise_level": 2.834,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_92.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2594,
+            "noise_level": 2.594,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_93.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2772,
+            "noise_level": 2.772,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_94.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2619,
+            "noise_level": 2.619,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_95.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2474,
+            "noise_level": 2.474,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_96.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2777,
+            "noise_level": 2.777,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_97.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2601,
+            "noise_level": 2.601,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_98.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2816,
+            "noise_level": 2.816,
+            "bo_round": 2
+        }
+    },
+    {
+        "image": "img_99.png",
+        "instruction": "The student is being asked to produce a graph of  that is monotonically increasing over the interval they actually use. In human terms: as  gets larger,  should also get larger. For a position graph, that means the object is always moving in the positive direction; for a generic function task, it simply means the function never decreases.",
+        "rubric": {
+            "max_score": 4,
+            "rules": [
+                {
+                    "id": "slope",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.05
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2614,
+            "noise_level": 2.614,
+            "bo_round": 2
+        }
+    }
+]

@@ -1,0 +1,62 @@
+{
+    "exercice_1": {
+        "suggested_strengths": [
+            0.3286,
+            0.3463,
+            0.2687,
+            0.2842,
+            0.2629
+        ],
+        "strength_bounds": [
+            0.2,
+            0.65
+        ],
+        "current_best_stress": 1.0,
+        "n_observations": 100
+    },
+    "exercice_2": {
+        "suggested_strengths": [
+            0.2341,
+            0.3656,
+            0.2,
+            0.205,
+            0.2101
+        ],
+        "strength_bounds": [
+            0.2,
+            0.65
+        ],
+        "current_best_stress": 0.4,
+        "n_observations": 100
+    },
+    "exercice_3": {
+        "suggested_strengths": [
+            0.2974,
+            0.3194,
+            0.339,
+            0.2,
+            0.205
+        ],
+        "strength_bounds": [
+            0.2,
+            0.65
+        ],
+        "current_best_stress": 0.5,
+        "n_observations": 100
+    },
+    "exercice_4": {
+        "suggested_strengths": [
+            0.3065,
+            0.3385,
+            0.3125,
+            0.2935,
+            0.3511
+        ],
+        "strength_bounds": [
+            0.2,
+            0.65
+        ],
+        "current_best_stress": 0.7,
+        "n_observations": 100
+    }
+}

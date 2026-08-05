@@ -1,0 +1,3502 @@
+[
+    {
+        "image": "img_0.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2,
+            "noise_level": 2.0,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_1.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.205,
+            "noise_level": 2.05,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_2.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2101,
+            "noise_level": 2.101,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_3.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2151,
+            "noise_level": 2.151,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_4.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2202,
+            "noise_level": 2.202,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_5.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2162,
+            "noise_level": 2.162,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_6.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2045,
+            "noise_level": 2.045,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_7.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2191,
+            "noise_level": 2.191,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_8.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2079,
+            "noise_level": 2.079,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_9.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2137,
+            "noise_level": 2.137,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_10.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2183,
+            "noise_level": 2.183,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_11.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2131,
+            "noise_level": 2.131,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_12.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2072,
+            "noise_level": 2.072,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_13.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2146,
+            "noise_level": 2.146,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_14.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2152,
+            "noise_level": 2.152,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_15.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2099,
+            "noise_level": 2.099,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_16.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2018,
+            "noise_level": 2.018,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_17.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2127,
+            "noise_level": 2.127,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_18.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2045,
+            "noise_level": 2.045,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_19.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2006,
+            "noise_level": 2.006,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_20.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2147,
+            "noise_level": 2.147,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_21.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2025,
+            "noise_level": 2.025,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_22.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2111,
+            "noise_level": 2.111,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_23.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2126,
+            "noise_level": 2.126,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_24.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2182,
+            "noise_level": 2.182,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_25.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2039,
+            "noise_level": 2.039,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_26.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2093,
+            "noise_level": 2.093,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_27.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2164,
+            "noise_level": 2.164,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_28.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2112,
+            "noise_level": 2.112,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_29.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2017,
+            "noise_level": 2.017,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_30.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2154,
+            "noise_level": 2.154,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_31.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.219,
+            "noise_level": 2.19,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_32.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2087,
+            "noise_level": 2.087,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_33.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2027,
+            "noise_level": 2.027,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_34.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.208,
+            "noise_level": 2.08,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_35.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2086,
+            "noise_level": 2.086,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_36.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2188,
+            "noise_level": 2.188,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_37.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2156,
+            "noise_level": 2.156,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_38.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2053,
+            "noise_level": 2.053,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_39.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2177,
+            "noise_level": 2.177,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_40.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2038,
+            "noise_level": 2.038,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_41.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2013,
+            "noise_level": 2.013,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_42.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2028,
+            "noise_level": 2.028,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_43.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2143,
+            "noise_level": 2.143,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_44.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2183,
+            "noise_level": 2.183,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_45.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.214,
+            "noise_level": 2.14,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_46.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2117,
+            "noise_level": 2.117,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_47.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2037,
+            "noise_level": 2.037,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_48.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2019,
+            "noise_level": 2.019,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_49.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2051,
+            "noise_level": 2.051,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_50.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2115,
+            "noise_level": 2.115,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_51.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2075,
+            "noise_level": 2.075,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_52.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.215,
+            "noise_level": 2.15,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_53.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2156,
+            "noise_level": 2.156,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_54.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2143,
+            "noise_level": 2.143,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_55.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2146,
+            "noise_level": 2.146,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_56.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2051,
+            "noise_level": 2.051,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_57.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2131,
+            "noise_level": 2.131,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_58.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2147,
+            "noise_level": 2.147,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_59.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2023,
+            "noise_level": 2.023,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_60.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2055,
+            "noise_level": 2.055,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_61.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2037,
+            "noise_level": 2.037,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_62.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2078,
+            "noise_level": 2.078,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_63.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2003,
+            "noise_level": 2.003,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_64.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2019,
+            "noise_level": 2.019,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_65.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2076,
+            "noise_level": 2.076,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_66.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2182,
+            "noise_level": 2.182,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_67.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2199,
+            "noise_level": 2.199,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_68.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2145,
+            "noise_level": 2.145,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_69.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2113,
+            "noise_level": 2.113,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_70.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2036,
+            "noise_level": 2.036,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_71.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2109,
+            "noise_level": 2.109,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_72.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2078,
+            "noise_level": 2.078,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_73.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2153,
+            "noise_level": 2.153,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_74.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2134,
+            "noise_level": 2.134,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_75.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2171,
+            "noise_level": 2.171,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_76.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2017,
+            "noise_level": 2.017,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_77.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2118,
+            "noise_level": 2.118,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_78.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2025,
+            "noise_level": 2.025,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_79.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.202,
+            "noise_level": 2.02,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_80.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2087,
+            "noise_level": 2.087,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_81.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2122,
+            "noise_level": 2.122,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_82.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2127,
+            "noise_level": 2.127,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_83.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.211,
+            "noise_level": 2.11,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_84.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2054,
+            "noise_level": 2.054,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_85.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2167,
+            "noise_level": 2.167,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_86.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2029,
+            "noise_level": 2.029,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_87.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2181,
+            "noise_level": 2.181,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_88.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2041,
+            "noise_level": 2.041,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_89.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2167,
+            "noise_level": 2.167,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_90.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2077,
+            "noise_level": 2.077,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_91.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2189,
+            "noise_level": 2.189,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_92.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2134,
+            "noise_level": 2.134,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_93.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2131,
+            "noise_level": 2.131,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_94.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2105,
+            "noise_level": 2.105,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_95.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.202,
+            "noise_level": 2.02,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_96.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2169,
+            "noise_level": 2.169,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_97.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2112,
+            "noise_level": 2.112,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_98.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2099,
+            "noise_level": 2.099,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_99.png",
+        "instruction": "The graph is , so the story must be encoded in the slope of the position graph:\n\ninitially moving forward means positive slope,\nthen stopping means zero slope for a sustained interval,\nthen moving backward means negative slope.\nThe most important conceptual point is that this problem is not about whether the graph is above or below the axis. On a position graph, \u201cforward\u201d and \u201cbackward\u201d are not the sign of ; they are the sign of the derivative.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "dfdx",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2086,
+            "noise_level": 2.086,
+            "bo_round": 1
+        }
+    }
+]

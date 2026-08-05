@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XAI-Enhanced Automatic Grading — Big Picture</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap');
+
+  :root {
+    --bg:        #0D1117;
+    --surface:   #161B22;
+    --border:    #21262D;
+    --teal:      #2DD4BF;
+    --blue:      #38BDF8;
+    --amber:     #FBBF24;
+    --red:       #F87171;
+    --green:     #4ADE80;
+    --purple:    #A78BFA;
+    --muted:     #6E7681;
+    --text:      #E6EDF3;
+    --text-dim:  #8B949E;
+    --mono:      'IBM Plex Mono', monospace;
+    --sans:      'IBM Plex Sans', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    font-family: var(--sans);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 48px 32px;
+  }
+
+  /* ── Header ── */
+  .header {
+    text-align: center;
+    margin-bottom: 52px;
+  }
+  .header-tag {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--teal);
+    border: 1px solid var(--teal);
+    padding: 3px 10px;
+    margin-bottom: 14px;
+    opacity: 0.85;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  .header p {
+    font-size: 13px;
+    font-weight: 300;
+    color: var(--text-dim);
+    font-style: italic;
+  }
+
+  /* ── Main canvas ── */
+  .canvas {
+    max-width: 1060px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* ── Row ── */
+  .row {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  /* ── Section label (left gutter) ── */
+  .row-label {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    border-right: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+
+  .row-content {
+    flex: 1;
+    padding: 20px 20px 20px 24px;
+  }
+
+  /* ── Connector arrows ── */
+  .arrow-row {
+    display: flex;
+    align-items: center;
+    padding: 0 0 0 60px;
+    height: 32px;
+  }
+  .arrow-line {
+    width: 2px;
+    height: 32px;
+    background: var(--border);
+    margin-left: 50%;
+    position: relative;
+  }
+  .arrow-line::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 7px solid var(--border);
+  }
+
+  /* ── NODE CARDS ── */
+  .node {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    padding: 14px 16px;
+    position: relative;
+  }
+  .node-title {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    margin-bottom: 5px;
+  }
+  .node-body {
+    font-size: 12px;
+    font-weight: 300;
+    color: var(--text-dim);
+    line-height: 1.55;
+  }
+  .node-tag {
+    position: absolute;
+    top: -1px;
+    right: 12px;
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    padding: 2px 7px;
+    font-weight: 600;
+  }
+
+  /* colour variants */
+  .c-teal  { border-color: var(--teal);   }
+  .c-blue  { border-color: var(--blue);   }
+  .c-amber { border-color: var(--amber);  }
+  .c-red   { border-color: var(--red);    }
+  .c-green { border-color: var(--green);  }
+  .c-purple{ border-color: var(--purple); }
+
+  .c-teal  .node-title { color: var(--teal);   }
+  .c-blue  .node-title { color: var(--blue);   }
+  .c-amber .node-title { color: var(--amber);  }
+  .c-red   .node-title { color: var(--red);    }
+  .c-green .node-title { color: var(--green);  }
+  .c-purple .node-title{ color: var(--purple); }
+
+  .c-teal  .node-tag { background: var(--teal);   color: var(--bg); }
+  .c-blue  .node-tag { background: var(--blue);   color: var(--bg); }
+  .c-amber .node-tag { background: var(--amber);  color: var(--bg); }
+  .c-red   .node-tag { background: var(--red);    color: var(--bg); }
+  .c-green .node-tag { background: var(--green);  color: var(--bg); }
+  .c-purple .node-tag { background: var(--purple);color: var(--bg); }
+
+  /* ── Horizontal flows ── */
+  .hflow {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+  }
+  .hflow .node { flex: 1; }
+  .hflow-arrow {
+    display: flex;
+    align-items: center;
+    padding: 0 6px;
+    flex-shrink: 0;
+  }
+  .hflow-arrow svg { opacity: 0.4; }
+
+  /* ── Split section (Part 1 / Part 2) ── */
+  .split {
+    display: flex;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .split-col { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .split-divider {
+    width: 1px;
+    background: var(--border);
+    flex-shrink: 0;
+    margin: 0 4px;
+  }
+
+  /* ── XAI triad ── */
+  .triad {
+    display: flex;
+    gap: 0;
+    align-items: stretch;
+  }
+  .triad .node { flex: 1; border-right: none; }
+  .triad .node:last-child { border-right: 1px solid var(--border); }
+  .triad-item { border-top: none; }
+
+  /* ── Finding strip ── */
+  .finding {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-top: none;
+  }
+  .finding-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+  .finding-text {
+    font-size: 12px;
+    font-weight: 300;
+    color: var(--text-dim);
+    line-height: 1.5;
+  }
+  .finding-text strong {
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  /* ── Criterion pill ── */
+  .pill {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 10px;
+    padding: 2px 8px;
+    border: 1px solid currentColor;
+    margin-top: 6px;
+    margin-right: 4px;
+  }
+
+  /* ── Section separator ── */
+  .sep {
+    height: 1px;
+    background: var(--border);
+    margin: 0 0 0 36px;
+  }
+
+  /* ── Metric row ── */
+  .metrics {
+    display: flex;
+    gap: 0;
+  }
+  .metric {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-right: none;
+    background: var(--surface);
+  }
+  .metric:last-child { border-right: 1px solid var(--border); }
+  .metric-value {
+    font-family: var(--mono);
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+  .metric-label {
+    font-size: 11px;
+    color: var(--text-dim);
+    font-weight: 300;
+  }
+
+  /* ── Footer ── */
+  .footer {
+    margin-top: 40px;
+    text-align: center;
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+  }
+
+  /* grid line background texture on certain rows */
+  .row-grid {
+    background-image:
+      linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* inline code */
+  code {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--teal);
+    background: rgba(45,212,191,0.08);
+    padding: 1px 5px;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-tag">RESEARCH APPROACH</div>
+  <h1>XAI-Enhanced Automatic Grading of Student Graph Submissions</h1>
+  <p>Similarity-based analysis using Proxy Models, Integrated Gradients, Grad-CAM &amp; LIME</p>
+</div>
+
+<div class="canvas">
+
+  <!-- ══════════════════════════════════════════
+       ROW 0 — INPUT
+  ══════════════════════════════════════════ -->
+  <div class="row">
+    <div class="row-label" style="color:var(--blue)">INPUT</div>
+    <div class="row-content" style="padding-bottom:12px">
+      <div class="hflow">
+        <div class="node c-blue">
+          <div class="node-tag">01</div>
+          <div class="node-title">Student Submissions</div>
+          <div class="node-body">PNG graph images from multiple pipeline rounds. Loaded from <code>round_*/</code> XLSX files alongside GPT-5.1 scores and max scores.</div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="20" height="16" viewBox="0 0 20 16"><path d="M0 8h16M10 2l8 6-8 6" stroke="var(--text)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="node c-blue">
+          <div class="node-tag">02</div>
+          <div class="node-title">Reference Answers</div>
+          <div class="node-body">Correct graph image per exercise, paired with instructor instruction text and structured JSON rubric.</div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="20" height="16" viewBox="0 0 20 16"><path d="M0 8h16M10 2l8 6-8 6" stroke="var(--text)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="node c-blue">
+          <div class="node-tag">03</div>
+          <div class="node-title">score_ratio</div>
+          <div class="node-body">Continuous target label in [0, 1]. Computed as GPT-5.1 score ÷ max_score. Used for both proxy training and similarity analysis.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══════════════════════════════════════════
+       ROW 1 — REPRESENTATION
+  ══════════════════════════════════════════ -->
+  <div class="row">
+    <div class="row-label" style="color:var(--teal)">REPRESENT&shy;ATION</div>
+    <div class="row-content">
+      <div class="hflow">
+        <div class="node c-teal" style="flex:2">
+          <div class="node-tag">04</div>
+          <div class="node-title">ResNet-50 Visual Encoder</div>
+          <div class="node-body">
+            Pre-trained on ImageNet. Backbone frozen, final average pool removed. Produces a 2048-dimensional feature vector per image. Embeddings cached on disk — computed once, reused across all downstream steps.
+          </div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="20" height="16" viewBox="0 0 20 16"><path d="M0 8h16M10 2l8 6-8 6" stroke="var(--text)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="node c-teal" style="flex:2">
+          <div class="node-tag">05</div>
+          <div class="node-title">Cosine Distance to Reference</div>
+          <div class="node-body">
+            For each student image, compute cosine distance to the reference embedding. This single scalar — <code>dist_to_ref</code> — measures visual similarity in feature space and drives the two-part analysis split.
+          </div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="20" height="16" viewBox="0 0 20 16"><path d="M0 8h16M10 2l8 6-8 6" stroke="var(--text)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="node c-teal" style="flex:1.4">
+          <div class="node-tag">KEY</div>
+          <div class="node-title">Threshold</div>
+          <div class="node-body" style="font-family:var(--mono);font-size:11px;line-height:1.8">
+            <span style="color:var(--teal)">SIM_THRESHOLD</span> = 0.25<br>
+            <span style="color:var(--amber)">GRADE_LOW</span> = 0.60<br>
+            <span style="color:var(--green)">GRADE_HIGH</span> = 0.60
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══════════════════════════════════════════
+       ROW 2 — PROXY MODEL
+  ══════════════════════════════════════════ -->
+  <div class="row row-grid">
+    <div class="row-label" style="color:var(--purple)">PROXY MODEL</div>
+    <div class="row-content" style="padding-bottom:8px">
+      <div class="hflow" style="margin-bottom:10px">
+        <div class="node c-purple" style="flex:3">
+          <div class="node-tag">TRAIN</div>
+          <div class="node-title">Linear Proxy Head</div>
+          <div class="node-body">
+            A single <code>nn.Linear(2048→1)</code> layer trained on top of the frozen encoder. 40 epochs, lr=1e-3, batch=128, MSE loss on <code>score_ratio</code>. Produces a differentiable approximation of GPT-5.1 scoring that supports gradient-based attribution.
+          </div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="20" height="16" viewBox="0 0 20 16"><path d="M0 8h16M10 2l8 6-8 6" stroke="var(--text)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="node c-purple" style="flex:3">
+          <div class="node-tag">CRITICAL</div>
+          <div class="node-title">Layer4 Fine-Tune</div>
+          <div class="node-body">
+            Only <code>layer4</code> (the last ResNet residual block) is unfrozen. 10 epochs, lr=5e-5. Without this step, gradients scatter through ImageNet texture features — all three XAI methods produce noise. Fine-tuning makes the encoder domain-aware.
+          </div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="20" height="16" viewBox="0 0 20 16"><path d="M0 8h16M10 2l8 6-8 6" stroke="var(--text)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="node c-purple" style="flex:2.2">
+          <div class="node-tag">EVAL</div>
+          <div class="node-title">20% Hold-out</div>
+          <div class="node-body" style="font-size:11.5px">
+            Stratified split. Metrics assess proxy quality before trusting XAI attributions.
+          </div>
+        </div>
+      </div>
+      <!-- Metrics -->
+      <div class="metrics">
+        <div class="metric">
+          <div class="metric-value" style="color:var(--purple)">~0.04</div>
+          <div class="metric-label">Val MSE</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value" style="color:var(--purple)">~0.14</div>
+          <div class="metric-label">MAE</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value" style="color:var(--purple)">0.78</div>
+          <div class="metric-label">Pearson r</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value" style="color:var(--purple)">0.75</div>
+          <div class="metric-label">Spearman ρ</div>
+        </div>
+        <div class="metric" style="flex:2.4">
+          <div class="metric-value" style="color:var(--muted);font-size:13px;font-weight:400;font-family:var(--sans);line-height:1.5">The proxy does not need to be perfect — it needs gradients that point at the same visual features GPT-5.1 uses.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══════════════════════════════════════════
+       ROW 3 — TWO-PART SPLIT
+  ══════════════════════════════════════════ -->
+  <div class="row">
+    <div class="row-label" style="color:var(--muted)">ANALYSIS</div>
+    <div class="row-content">
+      <div class="split">
+
+        <!-- PART 1 -->
+        <div class="split-col">
+          <div class="node c-red">
+            <div class="node-tag">PART 1</div>
+            <div class="node-title">Confusing Images</div>
+            <div class="node-body">
+              Images that look like the reference in feature space but receive a low GPT-5.1 score. The most diagnostically valuable cases — the error is subtle and not immediately obvious.
+              <br><br>
+              <span class="pill" style="color:var(--red)">dist_to_ref &lt; 0.25</span>
+              <span class="pill" style="color:var(--red)">score_ratio &lt; 0.60</span>
+            </div>
+          </div>
+          <div class="node c-red" style="border-top:none">
+            <div class="node-title">Selection</div>
+            <div class="node-body"><code>select_p1_rows()</code> — sorted by <code>dist_to_ref</code> ascending. The most visually similar confusing images appear first. Removes the stratified-band sampling bias.</div>
+          </div>
+          <div class="node c-red" style="border-top:none">
+            <div class="node-title">What it reveals</div>
+            <div class="node-body">Wrong axis scale or units in a graph that otherwise has the correct shape. The rubric is catching something the human eye would not immediately notice.</div>
+          </div>
+        </div>
+
+        <div class="split-divider"></div>
+
+        <!-- PART 2 -->
+        <div class="split-col">
+          <div class="node c-amber">
+            <div class="node-tag">PART 2</div>
+            <div class="node-title">Robust-to-Noise Images</div>
+            <div class="node-body">
+              Images that are far from the reference in feature space yet still receive a passing grade. These expose rubric gaps — paths through the rubric the instructor did not intend.
+              <br><br>
+              <span class="pill" style="color:var(--amber)">dist_to_ref ≥ 0.25</span>
+              <span class="pill" style="color:var(--amber)">score_ratio ≥ 0.60</span>
+            </div>
+          </div>
+          <div class="node c-amber" style="border-top:none">
+            <div class="node-title">Selection</div>
+            <div class="node-body">Sorted by <code>dist_to_ref</code> descending. The farthest-from-reference passing images appear first — the most extreme rubric gaps.</div>
+          </div>
+          <div class="node c-amber" style="border-top:none">
+            <div class="node-title">What it reveals</div>
+            <div class="node-body">The rubric checks some criteria but not others. A student who satisfies only the checked criteria passes even when the overall graph is wrong.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══════════════════════════════════════════
+       ROW 4 — XAI METHODS
+  ══════════════════════════════════════════ -->
+  <div class="row row-grid">
+    <div class="row-label" style="color:var(--green)">XAI METHODS</div>
+    <div class="row-content">
+
+      <!-- Triad header -->
+      <div class="triad">
+        <div class="node c-teal" style="border-bottom:none">
+          <div class="node-tag">IG</div>
+          <div class="node-title">Integrated Gradients</div>
+          <div class="node-body" style="font-size:11.5px">Integrates gradient of proxy output along a path from blurred baseline to input. <strong style="color:var(--text)">Pixel-precise.</strong> Resolves thin plotted lines.</div>
+        </div>
+        <div class="node c-amber" style="border-left:none;border-bottom:none">
+          <div class="node-tag">GC</div>
+          <div class="node-title">Grad-CAM</div>
+          <div class="node-body" style="font-size:11.5px">Weights 7×7 feature maps at layer4 by gradient importance. <strong style="color:var(--text)">Region-level.</strong> Robust to encoder artifacts.</div>
+        </div>
+        <div class="node c-green" style="border-left:none;border-bottom:none">
+          <div class="node-tag">LM</div>
+          <div class="node-title">LIME Superpixels</div>
+          <div class="node-body" style="font-size:11.5px">Perturbs Felzenszwalb superpixels, fits local linear model. <strong style="color:var(--text)">Segment-level.</strong> Green raises score, red lowers it.</div>
+        </div>
+      </div>
+
+      <!-- Key fixes -->
+      <div class="triad">
+        <div class="node c-teal" style="border-top:1px dashed rgba(45,212,191,0.25);border-bottom:none">
+          <div class="node-title" style="font-size:10px;color:var(--muted);font-weight:400;margin-bottom:6px">KEY FIXES APPLIED</div>
+          <div class="node-body" style="font-size:11px">
+            Blurred-input baseline (not black zeros)<br>
+            SmoothGrad: avg over 20 noisy copies<br>
+            Gaussian σ=4 + 99th-pct clip
+          </div>
+        </div>
+        <div class="node c-amber" style="border-left:none;border-top:1px dashed rgba(251,191,36,0.25);border-bottom:none">
+          <div class="node-title" style="font-size:10px;color:var(--muted);font-weight:400;margin-bottom:6px">KEY FIXES APPLIED</div>
+          <div class="node-body" style="font-size:11px">
+            Bicubic upsample 7×7 → 224×224<br>
+            Cross-validates IG results<br>
+            Runs without SmoothGrad (stable)
+          </div>
+        </div>
+        <div class="node c-green" style="border-left:none;border-top:1px dashed rgba(74,222,128,0.25);border-bottom:none">
+          <div class="node-title" style="font-size:10px;color:var(--muted);font-weight:400;margin-bottom:6px">KEY FIXES APPLIED</div>
+          <div class="node-body" style="font-size:11px">
+            Felzenszwalb (edge-sensitive, not SLIC)<br>
+            Regression (N,1) predict_fn<br>
+            hide_color=255, n_samples=1000
+          </div>
+        </div>
+      </div>
+
+      <!-- Agreement rule -->
+      <div class="finding" style="border-top:1px solid var(--border);border-color:var(--border)">
+        <div class="finding-dot" style="background:var(--green)"></div>
+        <div class="finding-text">
+          <strong>Cross-validation rule:</strong> When IG and Grad-CAM both highlight the same region, the attribution is real. When only IG fires, it may be a texture artifact. When LIME agrees with both, confidence is highest.
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══════════════════════════════════════════
+       ROW 5 — FINDINGS
+  ══════════════════════════════════════════ -->
+  <div class="row">
+    <div class="row-label" style="color:var(--amber)">FINDINGS</div>
+    <div class="row-content">
+      <div style="display:flex;flex-direction:column;gap:0">
+
+        <div class="finding" style="border-color:var(--border)">
+          <div class="finding-dot" style="background:var(--teal)"></div>
+          <div class="finding-text">
+            <strong>The proxy reads axis scale, not function geometry.</strong> Saliency maps consistently place warm regions on axis-label areas and line endpoints — where tick values are most legible — not on the interior of the curve. The system is detecting that the axis range looks different from the reference, which correlates with wrong units.
+          </div>
+        </div>
+
+        <div class="finding" style="border-top:none;border-color:var(--border)">
+          <div class="finding-dot" style="background:var(--amber)"></div>
+          <div class="finding-text">
+            <strong>Grad-CAM fires on axis-text regions; IG fires on the plotted line.</strong> The two methods reveal two simultaneous scoring signals: the geometric position of the line within the frame (IG), and the visual appearance of the axis label text (Grad-CAM). The proxy uses both as shortcuts for detecting wrong-unit submissions.
+          </div>
+        </div>
+
+        <div class="finding" style="border-top:none;border-color:var(--border)">
+          <div class="finding-dot" style="background:var(--green)"></div>
+          <div class="finding-text">
+            <strong>Exercise 4 (step function) shows the strongest three-method agreement.</strong> Sharp discontinuities produce strong gradient signals at every attribution scale. IG traces step edges precisely; Grad-CAM blobs at each discontinuity; LIME green patches follow the step geometry. High convergence = high confidence in the attribution.
+          </div>
+        </div>
+
+        <div class="finding" style="border-top:none;border-color:var(--border)">
+          <div class="finding-dot" style="background:var(--red)"></div>
+          <div class="finding-text">
+            <strong>LIME's red background carries a message.</strong> For wrong-unit images, hiding almost any superpixel raises the predicted score — the entire visual content of the image is penalised relative to the reference. The few green patches at curve endpoints are the only features that resemble what a correct plot looks like.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══════════════════════════════════════════
+       ROW 6 — OUTPUT
+  ══════════════════════════════════════════ -->
+  <div class="row">
+    <div class="row-label" style="color:var(--blue)">OUTPUT</div>
+    <div class="row-content">
+      <div class="hflow">
+        <div class="node c-blue">
+          <div class="node-tag">proxy_eval/</div>
+          <div class="node-title">Proxy Quality</div>
+          <div class="node-body">Learning curve · predicted vs actual scatter · residuals · low/mid/high example predictions</div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="14" height="12" viewBox="0 0 14 12"><path d="M0 6h10M6 1l5 5-5 5" stroke="var(--border)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <div class="node c-red">
+          <div class="node-tag">part1/</div>
+          <div class="node-title">Confusing Diagnostics</div>
+          <div class="node-body">Scatter · saliency · Grad-CAM · LIME · SHAP · GPT-5.1 prompt ablation</div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="14" height="12" viewBox="0 0 14 12"><path d="M0 6h10M6 1l5 5-5 5" stroke="var(--border)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <div class="node c-amber">
+          <div class="node-tag">part2/</div>
+          <div class="node-title">Rubric Gap Analysis</div>
+          <div class="node-body">Scatter · per-round breakdown · side-by-side pairs with stats panel</div>
+        </div>
+        <div class="hflow-arrow">
+          <svg width="14" height="12" viewBox="0 0 14 12"><path d="M0 6h10M6 1l5 5-5 5" stroke="var(--border)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <div class="node c-blue">
+          <div class="node-tag">report/</div>
+          <div class="node-title">Summary XLSX</div>
+          <div class="node-body">3 sheets: summary · part1_confusing · part2_robust_noise. Per-exercise per-round breakdown.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  XAI-Enhanced Automatic Grading · ResNet-50 Proxy · Integrated Gradients · Grad-CAM · LIME
+</div>
+
+</body>
+</html>

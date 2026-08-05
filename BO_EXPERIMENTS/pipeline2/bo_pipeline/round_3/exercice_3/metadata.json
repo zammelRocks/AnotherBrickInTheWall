@@ -1,0 +1,4202 @@
+[
+    {
+        "image": "img_0.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3197,
+            "noise_level": 3.197,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_1.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3059,
+            "noise_level": 3.059,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_2.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2957,
+            "noise_level": 2.957,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_3.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2802,
+            "noise_level": 2.802,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_4.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3268,
+            "noise_level": 3.268,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_5.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3325,
+            "noise_level": 3.325,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_6.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.328,
+            "noise_level": 3.28,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_7.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3386,
+            "noise_level": 3.386,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_8.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3065,
+            "noise_level": 3.065,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_9.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3225,
+            "noise_level": 3.225,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_10.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3145,
+            "noise_level": 3.145,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_11.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3175,
+            "noise_level": 3.175,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_12.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3311,
+            "noise_level": 3.311,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_13.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.327,
+            "noise_level": 3.27,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_14.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3011,
+            "noise_level": 3.011,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_15.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3395,
+            "noise_level": 3.395,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_16.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3145,
+            "noise_level": 3.145,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_17.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3328,
+            "noise_level": 3.328,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_18.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.316,
+            "noise_level": 3.16,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_19.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3248,
+            "noise_level": 3.248,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_20.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3288,
+            "noise_level": 3.288,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_21.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3072,
+            "noise_level": 3.072,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_22.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3103,
+            "noise_level": 3.103,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_23.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.312,
+            "noise_level": 3.12,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_24.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3158,
+            "noise_level": 3.158,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_25.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3345,
+            "noise_level": 3.345,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_26.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3003,
+            "noise_level": 3.003,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_27.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3366,
+            "noise_level": 3.366,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_28.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.319,
+            "noise_level": 3.19,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_29.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3315,
+            "noise_level": 3.315,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_30.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3227,
+            "noise_level": 3.227,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_31.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3097,
+            "noise_level": 3.097,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_32.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3128,
+            "noise_level": 3.128,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_33.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3224,
+            "noise_level": 3.224,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_34.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3214,
+            "noise_level": 3.214,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_35.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3359,
+            "noise_level": 3.359,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_36.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3012,
+            "noise_level": 3.012,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_37.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3059,
+            "noise_level": 3.059,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_38.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3019,
+            "noise_level": 3.019,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_39.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3094,
+            "noise_level": 3.094,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_40.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3087,
+            "noise_level": 3.087,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_41.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3394,
+            "noise_level": 3.394,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_42.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3289,
+            "noise_level": 3.289,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_43.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.331,
+            "noise_level": 3.31,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_44.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3178,
+            "noise_level": 3.178,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_45.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3214,
+            "noise_level": 3.214,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_46.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3109,
+            "noise_level": 3.109,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_47.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3057,
+            "noise_level": 3.057,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_48.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3328,
+            "noise_level": 3.328,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_49.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3098,
+            "noise_level": 3.098,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_50.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3135,
+            "noise_level": 3.135,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_51.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3078,
+            "noise_level": 3.078,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_52.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3209,
+            "noise_level": 3.209,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_53.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3261,
+            "noise_level": 3.261,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_54.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3316,
+            "noise_level": 3.316,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_55.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3024,
+            "noise_level": 3.024,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_56.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3326,
+            "noise_level": 3.326,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_57.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3378,
+            "noise_level": 3.378,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_58.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3121,
+            "noise_level": 3.121,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_59.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3087,
+            "noise_level": 3.087,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_60.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3256,
+            "noise_level": 3.256,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_61.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3339,
+            "noise_level": 3.339,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_62.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3025,
+            "noise_level": 3.025,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_63.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3097,
+            "noise_level": 3.097,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_64.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3151,
+            "noise_level": 3.151,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_65.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3136,
+            "noise_level": 3.136,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_66.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2999,
+            "noise_level": 2.999,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_67.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3071,
+            "noise_level": 3.071,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_68.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3287,
+            "noise_level": 3.287,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_69.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3283,
+            "noise_level": 3.283,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_70.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3267,
+            "noise_level": 3.267,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_71.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3112,
+            "noise_level": 3.112,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_72.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3298,
+            "noise_level": 3.298,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_73.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3364,
+            "noise_level": 3.364,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_74.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3326,
+            "noise_level": 3.326,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_75.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.32,
+            "noise_level": 3.2,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_76.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3171,
+            "noise_level": 3.171,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_77.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3271,
+            "noise_level": 3.271,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_78.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3232,
+            "noise_level": 3.232,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_79.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3275,
+            "noise_level": 3.275,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_80.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3027,
+            "noise_level": 3.027,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_81.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3332,
+            "noise_level": 3.332,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_82.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3038,
+            "noise_level": 3.038,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_83.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3336,
+            "noise_level": 3.336,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_84.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3156,
+            "noise_level": 3.156,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_85.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3245,
+            "noise_level": 3.245,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_86.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3187,
+            "noise_level": 3.187,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_87.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3281,
+            "noise_level": 3.281,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_88.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3054,
+            "noise_level": 3.054,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_89.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3049,
+            "noise_level": 3.049,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_90.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3352,
+            "noise_level": 3.352,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_91.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3067,
+            "noise_level": 3.067,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_92.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3273,
+            "noise_level": 3.273,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_93.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3389,
+            "noise_level": 3.389,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_94.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3076,
+            "noise_level": 3.076,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_95.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3045,
+            "noise_level": 3.045,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_96.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3188,
+            "noise_level": 3.188,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_97.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3287,
+            "noise_level": 3.287,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_98.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3242,
+            "noise_level": 3.242,
+            "bo_round": 3
+        }
+    },
+    {
+        "image": "img_99.png",
+        "instruction": "The graph is , so:\n\n\u201cstarts from rest\u201d means initial velocity is zero, hence the initial slope is zero;\n\u201caccelerates forward\u201d means velocity is increasing in the positive direction, hence the second derivative is positive during the first phase;\n\u201cthen drives with constant speed\u201d means velocity becomes a positive constant, hence the position graph becomes a straight line with positive slope during the later phase, so the second derivative becomes zero.\nThis problem is all about derivative relationships.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "stopped",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "forward",
+                    "points": 2,
+                    "quantity": "dfdx",
+                    "relation": "ge",
+                    "expected": 0
+                },
+                {
+                    "id": "acc",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "gt",
+                    "expected": 0.05
+                },
+                {
+                    "id": "const",
+                    "points": 3,
+                    "quantity": "d2fdx2",
+                    "relation": "eq",
+                    "expected": 0
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3348,
+            "noise_level": 3.348,
+            "bo_round": 3
+        }
+    }
+]

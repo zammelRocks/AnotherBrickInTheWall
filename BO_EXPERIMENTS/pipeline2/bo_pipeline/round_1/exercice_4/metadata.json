@@ -1,0 +1,3502 @@
+[
+    {
+        "image": "img_0.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3065,
+            "noise_level": 3.065,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_1.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3385,
+            "noise_level": 3.385,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_2.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3125,
+            "noise_level": 3.125,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_3.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2935,
+            "noise_level": 2.935,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_4.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3511,
+            "noise_level": 3.511,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_5.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3242,
+            "noise_level": 3.242,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_6.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3126,
+            "noise_level": 3.126,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_7.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.308,
+            "noise_level": 3.08,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_8.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3187,
+            "noise_level": 3.187,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_9.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2999,
+            "noise_level": 2.999,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_10.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3075,
+            "noise_level": 3.075,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_11.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3217,
+            "noise_level": 3.217,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_12.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.299,
+            "noise_level": 2.99,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_13.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2952,
+            "noise_level": 2.952,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_14.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3175,
+            "noise_level": 3.175,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_15.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.314,
+            "noise_level": 3.14,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_16.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3202,
+            "noise_level": 3.202,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_17.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3202,
+            "noise_level": 3.202,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_18.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3162,
+            "noise_level": 3.162,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_19.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.287,
+            "noise_level": 2.87,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_20.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.318,
+            "noise_level": 3.18,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_21.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2956,
+            "noise_level": 2.956,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_22.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3207,
+            "noise_level": 3.207,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_23.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2989,
+            "noise_level": 2.989,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_24.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3161,
+            "noise_level": 3.161,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_25.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3248,
+            "noise_level": 3.248,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_26.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3077,
+            "noise_level": 3.077,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_27.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.293,
+            "noise_level": 2.93,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_28.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3115,
+            "noise_level": 3.115,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_29.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3177,
+            "noise_level": 3.177,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_30.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3151,
+            "noise_level": 3.151,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_31.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3048,
+            "noise_level": 3.048,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_32.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2998,
+            "noise_level": 2.998,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_33.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.313,
+            "noise_level": 3.13,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_34.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3203,
+            "noise_level": 3.203,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_35.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3218,
+            "noise_level": 3.218,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_36.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2951,
+            "noise_level": 2.951,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_37.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2949,
+            "noise_level": 2.949,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_38.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2905,
+            "noise_level": 2.905,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_39.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3079,
+            "noise_level": 3.079,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_40.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3131,
+            "noise_level": 3.131,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_41.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3017,
+            "noise_level": 3.017,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_42.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3027,
+            "noise_level": 3.027,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_43.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2971,
+            "noise_level": 2.971,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_44.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2941,
+            "noise_level": 2.941,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_45.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3088,
+            "noise_level": 3.088,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_46.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2921,
+            "noise_level": 2.921,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_47.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2955,
+            "noise_level": 2.955,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_48.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3139,
+            "noise_level": 3.139,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_49.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3111,
+            "noise_level": 3.111,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_50.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3131,
+            "noise_level": 3.131,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_51.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3188,
+            "noise_level": 3.188,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_52.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3176,
+            "noise_level": 3.176,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_53.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.313,
+            "noise_level": 3.13,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_54.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3193,
+            "noise_level": 3.193,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_55.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.308,
+            "noise_level": 3.08,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_56.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3032,
+            "noise_level": 3.032,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_57.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2899,
+            "noise_level": 2.899,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_58.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3084,
+            "noise_level": 3.084,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_59.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3012,
+            "noise_level": 3.012,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_60.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3069,
+            "noise_level": 3.069,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_61.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3052,
+            "noise_level": 3.052,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_62.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3101,
+            "noise_level": 3.101,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_63.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2912,
+            "noise_level": 2.912,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_64.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.317,
+            "noise_level": 3.17,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_65.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3214,
+            "noise_level": 3.214,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_66.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3083,
+            "noise_level": 3.083,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_67.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3011,
+            "noise_level": 3.011,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_68.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2986,
+            "noise_level": 2.986,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_69.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2959,
+            "noise_level": 2.959,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_70.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.325,
+            "noise_level": 3.25,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_71.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3203,
+            "noise_level": 3.203,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_72.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3092,
+            "noise_level": 3.092,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_73.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3206,
+            "noise_level": 3.206,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_74.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3258,
+            "noise_level": 3.258,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_75.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2973,
+            "noise_level": 2.973,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_76.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3043,
+            "noise_level": 3.043,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_77.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3076,
+            "noise_level": 3.076,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_78.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.298,
+            "noise_level": 2.98,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_79.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2871,
+            "noise_level": 2.871,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_80.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3197,
+            "noise_level": 3.197,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_81.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2974,
+            "noise_level": 2.974,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_82.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3047,
+            "noise_level": 3.047,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_83.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3189,
+            "noise_level": 3.189,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_84.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2999,
+            "noise_level": 2.999,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_85.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3145,
+            "noise_level": 3.145,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_86.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3091,
+            "noise_level": 3.091,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_87.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2884,
+            "noise_level": 2.884,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_88.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2895,
+            "noise_level": 2.895,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_89.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.313,
+            "noise_level": 3.13,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_90.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3111,
+            "noise_level": 3.111,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_91.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3006,
+            "noise_level": 3.006,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_92.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2913,
+            "noise_level": 2.913,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_93.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3076,
+            "noise_level": 3.076,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_94.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3008,
+            "noise_level": 3.008,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_95.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3135,
+            "noise_level": 3.135,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_96.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2898,
+            "noise_level": 2.898,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_97.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3182,
+            "noise_level": 3.182,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_98.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.3082,
+            "noise_level": 3.082,
+            "bo_round": 1
+        }
+    },
+    {
+        "image": "img_99.png",
+        "instruction": "The graph is now velocity versus time, so the story is represented by the value of the function itself, not its slope:\n\ninitially going forward means ,\nthen stopping means  for a sustained interval,\nthen going backward means .\nThis problem is conceptually simpler than Scenario 2 once the representation is understood, but that representational distinction is exactly what makes it pedagogically important.",
+        "rubric": {
+            "max_score": 10,
+            "rules": [
+                {
+                    "id": "forward",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "gt",
+                    "expected": 0.1
+                },
+                {
+                    "id": "parking",
+                    "points": 4,
+                    "quantity": "f",
+                    "relation": "eq",
+                    "expected": 0
+                },
+                {
+                    "id": "reverse",
+                    "points": 3,
+                    "quantity": "f",
+                    "relation": "lt",
+                    "expected": -0.1
+                }
+            ]
+        },
+        "distortion": {
+            "strength": 0.2968,
+            "noise_level": 2.968,
+            "bo_round": 1
+        }
+    }
+]
