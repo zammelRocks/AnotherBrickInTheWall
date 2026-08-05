@@ -1,0 +1,37 @@
+# --- Data / media files (requested) ---
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.xls
+*.xlsx
+
+# --- Secrets ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# --- Virtual environments ---
+venv_sd/
+venv/
+.venv/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Regeneratable cache data ---
+*.npz
+
+# --- Tooling ---
+.claude/

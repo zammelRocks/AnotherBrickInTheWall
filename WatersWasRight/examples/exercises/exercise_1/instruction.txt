@@ -1,0 +1,3 @@
+A car starts by moving forward, then parks for a while, then reverses.
+Sketch f(t), the car's forward velocity, for the whole trip: positive
+while moving forward, zero while parked, and negative while reversing.
