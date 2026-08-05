@@ -1,2 +1,0 @@
-Draw the velocity-time graph for an object that starts at rest and
-accelerates uniformly to the right for the entire duration shown.
